@@ -93,7 +93,7 @@ export default function ServiciosPage() {
             </p>
             <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl text-soft-champagne leading-tight mb-6">
               <span className="text-balance">Soluciones de transformación</span>
-              <span className="block mt-2 text-gradient">para cada etapa de tu camino</span>
+              <span className="block mt-2 text-gradient-gold">para cada etapa de tu camino</span>
             </h1>
             <p className="text-soft-champagne/70 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">
               Ya sea que estés comenzando tu reinvención o llevando tu negocio al siguiente nivel, 
@@ -104,7 +104,7 @@ export default function ServiciosPage() {
       </section>
 
       {/* Individual Services */}
-      <section className="py-24 bg-soft-champagne">
+      <section className="py-24 bg-white">
         <div className="container mx-auto px-6">
           <div className="max-w-6xl mx-auto">
             <div className="text-center mb-16">
@@ -196,7 +196,7 @@ export default function ServiciosPage() {
               <Button
                 size="lg"
                 variant="outline"
-                className="border-soft-champagne/30 text-soft-champagne hover:bg-soft-champagne/10 rounded-full px-8"
+                className="bg-transparent border-soft-champagne/30 text-soft-champagne hover:bg-soft-champagne/10 hover:text-soft-champagne rounded-full px-8"
                 asChild
               >
                 <Link href="/aplicar">
@@ -211,7 +211,7 @@ export default function ServiciosPage() {
       </section>
 
       {/* Corporate Services */}
-      <section className="py-24 bg-soft-champagne">
+      <section className="py-24 bg-white">
         <div className="container mx-auto px-6">
           <div className="max-w-5xl mx-auto">
             <div className="text-center mb-16">

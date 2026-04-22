@@ -28,10 +28,8 @@ export function HeroSection() {
 
         {/* Main Headline */}
         <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl xl:text-7xl text-soft-champagne leading-tight mb-6 max-w-5xl mx-auto text-balance">
-          El laboratorio donde mujeres{" "}
-          <span className="text-gradient">rediseñan su vida profesional</span>{" "}
-          y crean su{" "}
-          <span className="text-gradient-gold">independencia financiera</span>
+          El laboratorio donde mujeres rediseñan su vida profesional{" "}
+          <span className="text-gradient-gold">y crean su independencia financiera</span>
         </h1>
 
         {/* Subtitle */}
@@ -55,7 +53,7 @@ export function HeroSection() {
             asChild
             size="lg"
             variant="outline"
-            className="border-sunset-gold text-sunset-gold hover:bg-sunset-gold hover:text-deep-navy font-medium text-lg px-8 py-6"
+            className="bg-transparent border-sunset-gold text-sunset-gold hover:bg-sunset-gold hover:text-deep-navy font-medium text-lg px-8 py-6"
           >
             <Link href="/agenda">
               Agenda tu Cita Estratégica
@@ -83,7 +81,7 @@ export function HeroSection() {
       </div>
 
       {/* Bottom Gradient */}
-      <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-soft-champagne to-transparent" />
+      <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-white to-transparent" />
     </section>
   )
 }

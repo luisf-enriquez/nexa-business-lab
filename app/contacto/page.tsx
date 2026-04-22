@@ -41,7 +41,7 @@ export default function ContactoPage() {
             </p>
             <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl text-soft-champagne leading-tight mb-6 text-balance">
               Conversemos sobre tu{" "}
-              <span className="text-gradient">transformación</span>
+              <span className="text-gradient-gold">transformación</span>
             </h1>
             <p className="text-soft-champagne/80 text-lg md:text-xl leading-relaxed">
               El primer paso hacia tu reinvención profesional es una conversación. 
@@ -54,7 +54,7 @@ export default function ContactoPage() {
       </section>
 
       {/* Contact Section */}
-      <section className="py-24 bg-soft-champagne">
+      <section className="py-24 bg-white">
         <div className="container mx-auto px-6">
           <div className="max-w-6xl mx-auto">
             <div className="grid lg:grid-cols-2 gap-16">

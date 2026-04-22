@@ -24,7 +24,7 @@ export function SolutionSection() {
             </p>
             <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl text-deep-navy mb-6 text-balance">
               Existe una forma diferente de{" "}
-              <span className="text-gradient">rediseñar tu vida profesional</span>
+rediseñar tu vida profesional
             </h2>
             <p className="text-deep-navy/70 text-lg leading-relaxed mb-8">
               NEXA Business Lab es un espacio donde estrategia, identidad y propósito se integran 

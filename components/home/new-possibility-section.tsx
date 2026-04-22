@@ -41,7 +41,7 @@ export function NewPossibilitySection() {
             </p>
             <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl text-soft-champagne leading-tight mb-6">
               <span className="text-balance">Existe una forma diferente de</span>
-              <span className="block text-gradient mt-2">rediseñar tu vida profesional</span>
+              <span className="block text-gradient-gold mt-2">rediseñar tu vida profesional</span>
             </h2>
             <p className="text-soft-champagne/70 text-lg max-w-2xl mx-auto leading-relaxed">
               NEXA es un espacio donde estrategia, identidad y propósito se integran 

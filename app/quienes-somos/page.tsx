@@ -62,7 +62,7 @@ export default function QuienesSomosPage() {
             </p>
             <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl text-soft-champagne leading-tight mb-6 text-balance">
               Detrás de NEXA hay una{" "}
-              <span className="text-gradient">misión de transformación</span>
+              <span className="text-gradient-gold">misión de transformación</span>
             </h1>
             <p className="text-soft-champagne/80 text-lg md:text-xl leading-relaxed">
               Somos un laboratorio de reinvención profesional para mujeres que saben 
@@ -75,7 +75,7 @@ export default function QuienesSomosPage() {
       </section>
 
       {/* Founder Story Section */}
-      <section className="py-24 bg-soft-champagne">
+      <section className="py-24 bg-white">
         <div className="container mx-auto px-6">
           <div className="max-w-5xl mx-auto">
             <div className="grid lg:grid-cols-2 gap-16 items-center">
@@ -86,7 +86,7 @@ export default function QuienesSomosPage() {
                 </p>
                 <h2 className="font-serif text-3xl md:text-4xl text-deep-navy leading-tight mb-6">
                   Una vocación nacida de la{" "}
-                  <span className="text-gradient">experiencia</span>
+experiencia
                 </h2>
                 <div className="space-y-6 text-deep-navy/70 leading-relaxed">
                   <p>
@@ -181,7 +181,7 @@ export default function QuienesSomosPage() {
       </section>
 
       {/* Values Section */}
-      <section className="py-24 bg-soft-champagne">
+      <section className="py-24 bg-white">
         <div className="container mx-auto px-6">
           <div className="max-w-6xl mx-auto">
             <div className="text-center mb-16">

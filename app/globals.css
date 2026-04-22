@@ -12,7 +12,7 @@
   --soft-champagne: #F7EADC;
   
   /* Semantic tokens based on NEXA palette */
-  --background: #F7EADC;
+  --background: #FFFFFF;
   --foreground: #0B1229;
   --card: #FFFFFF;
   --card-foreground: #0B1229;
@@ -22,7 +22,7 @@
   --primary-foreground: #FFFFFF;
   --secondary: #FF2D95;
   --secondary-foreground: #FFFFFF;
-  --muted: #F7EADC;
+  --muted: #F7F8FA;
   --muted-foreground: #4A5568;
   --accent: #F5C46A;
   --accent-foreground: #0B1229;
@@ -166,7 +166,7 @@
 
 /* Premium text gradient */
 .text-gradient {
-  background: linear-gradient(135deg, var(--royal-purple), var(--magenta-glow));
+  background: linear-gradient(135deg, var(--sunset-gold), #FFD699);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;

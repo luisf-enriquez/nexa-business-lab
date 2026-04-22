@@ -199,7 +199,7 @@ export function DiagnosticTest() {
           </p>
 
           {/* Recommendation Box */}
-          <div className="bg-soft-champagne rounded-2xl p-6 mb-8">
+          <div className="bg-white rounded-2xl p-6 mb-8">
             <h3 className="font-medium text-deep-navy mb-3">Nuestra Recomendación</h3>
             <p className="text-deep-navy/70 leading-relaxed">
               {result.recommendation}

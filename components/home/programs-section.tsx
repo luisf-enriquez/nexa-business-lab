@@ -67,7 +67,7 @@ const programContent = [
 
 export function ProgramsSection() {
   return (
-    <section className="py-24 md:py-32 bg-soft-champagne relative overflow-hidden">
+    <section className="py-24 md:py-32 bg-white relative overflow-hidden">
       {/* Decorative Elements */}
       <div className="absolute top-20 right-0 w-96 h-96 bg-royal-purple/5 rounded-full blur-3xl" />
       <div className="absolute bottom-20 left-0 w-80 h-80 bg-magenta-glow/5 rounded-full blur-3xl" />
@@ -81,7 +81,7 @@ export function ProgramsSection() {
             </p>
             <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl text-deep-navy leading-tight mb-6">
               <span className="text-balance">Elige tu nivel de</span>
-              <span className="block mt-2 text-gradient">transformación</span>
+              <span className="block mt-2">transformación</span>
             </h2>
             <p className="text-deep-navy/70 text-lg max-w-2xl mx-auto">
               Tres niveles diseñados para adaptarse a tus necesidades, 

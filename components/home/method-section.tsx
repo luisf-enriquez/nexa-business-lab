@@ -49,7 +49,7 @@ const dimensions = [
 
 export function MethodSection() {
   return (
-    <section className="py-24 md:py-32 bg-soft-champagne relative overflow-hidden">
+    <section className="py-24 md:py-32 bg-white relative overflow-hidden">
       {/* Decorative Elements */}
       <div className="absolute top-20 left-10 w-64 h-64 bg-royal-purple/5 rounded-full blur-3xl" />
       <div className="absolute bottom-20 right-10 w-80 h-80 bg-magenta-glow/5 rounded-full blur-3xl" />
@@ -63,9 +63,7 @@ export function MethodSection() {
             </p>
             <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl text-deep-navy leading-tight mb-6">
               <span className="text-balance">Tres dimensiones de</span>
-              <span className="block mt-2">
-                <span className="text-gradient">transformación integral</span>
-              </span>
+              <span className="block mt-2">transformación integral</span>
             </h2>
             <p className="text-deep-navy/70 text-lg max-w-2xl mx-auto">
               Un proceso diseñado para trabajar simultáneamente tu transformación interna, 

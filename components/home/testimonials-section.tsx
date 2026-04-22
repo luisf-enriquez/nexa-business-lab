@@ -68,7 +68,7 @@ export function TestimonialsSection() {
             </p>
             <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl text-soft-champagne leading-tight mb-6">
               <span className="text-balance">Mujeres que rediseñaron</span>
-              <span className="block mt-2 text-gradient">su vida profesional</span>
+              <span className="block mt-2 text-gradient-gold">su vida profesional</span>
             </h2>
           </div>
 

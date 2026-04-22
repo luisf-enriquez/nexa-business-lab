@@ -46,7 +46,7 @@ export function CurriculumSection() {
           </p>
           <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl text-deep-navy mb-6 text-balance">
             Formación integral para{" "}
-            <span className="text-gradient">mujeres empresarias</span>
+mujeres empresarias
           </h2>
           <p className="text-deep-navy/70 text-lg leading-relaxed">
             Todo lo que necesitas para construir un negocio rentable, 

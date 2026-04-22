@@ -28,7 +28,7 @@ export default function DiagnosticoPage() {
             </p>
             <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl text-soft-champagne leading-tight mb-6">
               <span className="text-balance">Diagnóstico de</span>
-              <span className="block mt-2 text-gradient">Reinvención Profesional</span>
+              <span className="block mt-2 text-gradient-gold">Reinvención Profesional</span>
             </h1>
             <p className="text-soft-champagne/70 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">
               Descubre en qué punto te encuentras en tu camino de transformación profesional 
@@ -39,7 +39,7 @@ export default function DiagnosticoPage() {
       </section>
 
       {/* Test Section */}
-      <section className="py-16 bg-soft-champagne">
+      <section className="py-16 bg-white">
         <div className="container mx-auto px-6">
           <div className="max-w-3xl mx-auto">
             <DiagnosticTest />

@@ -30,7 +30,7 @@ export function CTASection() {
           {/* Heading */}
           <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl xl:text-6xl text-soft-champagne leading-tight mb-6">
             <span className="text-balance">¿Lista para rediseñar</span>
-            <span className="block mt-2 text-gradient">tu vida profesional?</span>
+            <span className="block mt-2 text-gradient-gold">tu vida profesional?</span>
           </h2>
 
           {/* Description */}
@@ -55,7 +55,7 @@ export function CTASection() {
             <Button
               size="lg"
               variant="outline"
-              className="border-soft-champagne/30 text-soft-champagne hover:bg-soft-champagne/10 hover:border-soft-champagne/50 rounded-full px-8 py-6 text-base"
+              className="bg-transparent border-soft-champagne/30 text-soft-champagne hover:bg-soft-champagne/10 hover:text-soft-champagne hover:border-soft-champagne/50 rounded-full px-8 py-6 text-base"
               asChild
             >
               <Link href="/contacto" className="flex items-center gap-2">

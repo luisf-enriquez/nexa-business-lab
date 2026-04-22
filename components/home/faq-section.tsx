@@ -44,7 +44,7 @@ const faqs = [
 
 export function FAQSection() {
   return (
-    <section className="py-24 md:py-32 bg-soft-champagne relative overflow-hidden">
+    <section className="py-24 md:py-32 bg-white relative overflow-hidden">
       {/* Decorative Elements */}
       <div className="absolute top-20 left-10 w-64 h-64 bg-royal-purple/5 rounded-full blur-3xl" />
       <div className="absolute bottom-20 right-10 w-80 h-80 bg-magenta-glow/5 rounded-full blur-3xl" />

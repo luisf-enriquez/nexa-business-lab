@@ -149,7 +149,7 @@ export default function AcademiaPage() {
             </p>
             <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl text-soft-champagne leading-tight mb-6 text-balance">
               El programa de{" "}
-              <span className="text-gradient">transformación profesional</span>{" "}
+              <span className="text-gradient-gold">transformación profesional</span>{" "}
               más completo
             </h1>
             <p className="text-soft-champagne/80 text-lg md:text-xl leading-relaxed">
@@ -163,7 +163,7 @@ export default function AcademiaPage() {
       </section>
 
       {/* Programs Section */}
-      <section id="programas" className="py-24 bg-soft-champagne">
+      <section id="programas" className="py-24 bg-white">
         <div className="container mx-auto px-6">
           <div className="max-w-6xl mx-auto">
             <div className="text-center mb-16">
@@ -172,7 +172,7 @@ export default function AcademiaPage() {
               </p>
               <h2 className="font-serif text-3xl md:text-4xl text-deep-navy leading-tight mb-6">
                 Tres caminos hacia tu{" "}
-                <span className="text-gradient">transformación</span>
+transformación
               </h2>
             </div>
 
@@ -254,7 +254,7 @@ export default function AcademiaPage() {
               </p>
               <h2 className="font-serif text-3xl md:text-4xl text-deep-navy leading-tight mb-6">
                 Formación integral en{" "}
-                <span className="text-gradient">estrategia de negocios</span>
+estrategia de negocios
               </h2>
               <p className="text-deep-navy/70 text-lg max-w-2xl mx-auto">
                 Todo lo que necesitas para construir un negocio rentable, 
@@ -331,7 +331,7 @@ export default function AcademiaPage() {
       </section>
 
       {/* Results Section */}
-      <section className="py-24 bg-soft-champagne">
+      <section className="py-24 bg-white">
         <div className="container mx-auto px-6">
           <div className="max-w-4xl mx-auto">
             <div className="bg-gradient-to-br from-deep-navy to-deep-navy/95 rounded-3xl p-10 md:p-16 relative overflow-hidden">
@@ -367,7 +367,7 @@ export default function AcademiaPage() {
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="font-serif text-3xl md:text-4xl text-deep-navy leading-tight mb-6 text-balance">
               ¿No sabes qué nivel es el{" "}
-              <span className="text-gradient">ideal para ti</span>?
+ideal para ti?
             </h2>
             <p className="text-deep-navy/70 text-lg mb-10">
               Realiza nuestro test diagnóstico gratuito o agenda una cita estratégica 

@@ -286,7 +286,7 @@ export default function TestDiagnosticoPage() {
                     <Button
                       size="lg"
                       variant="outline"
-                      className="flex-1 border-soft-champagne/30 text-soft-champagne hover:bg-soft-champagne/10 rounded-full"
+                      className="flex-1 bg-transparent border-soft-champagne/30 text-soft-champagne hover:bg-soft-champagne/10 hover:text-soft-champagne rounded-full"
                       asChild
                     >
                       <Link href="/contacto">
@@ -335,7 +335,7 @@ export default function TestDiagnosticoPage() {
                 </p>
                 <h1 className="font-serif text-3xl md:text-4xl text-soft-champagne mb-4 text-balance">
                   Descubre tu perfil de{" "}
-                  <span className="text-gradient">reinvención profesional</span>
+                  <span className="text-gradient-gold">reinvención profesional</span>
                 </h1>
                 <p className="text-soft-champagne/70">
                   Responde 10 preguntas para conocer tu punto de partida y 

@@ -33,7 +33,7 @@ export function Navigation() {
       className={cn(
         "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
         scrolled
-          ? "bg-deep-navy/95 backdrop-blur-md shadow-lg py-2"
+          ? "bg-deep-navy backdrop-blur-md shadow-lg py-2"
           : "bg-transparent py-4"
       )}
     >
@@ -71,7 +71,7 @@ export function Navigation() {
           <div className="hidden lg:flex items-center gap-4">
             <Button
               variant="outline"
-              className="border-soft-champagne/30 text-soft-champagne hover:bg-soft-champagne/10 hover:border-soft-champagne/50 rounded-full px-6"
+              className="bg-transparent border-soft-champagne/30 text-soft-champagne hover:bg-soft-champagne/10 hover:text-soft-champagne hover:border-soft-champagne/50 rounded-full px-6"
               asChild
             >
               <Link href="/contacto">Agenda tu Cita</Link>
@@ -115,7 +115,7 @@ export function Navigation() {
             <div className="flex flex-col gap-4 mt-8 w-full max-w-xs">
               <Button
                 variant="outline"
-                className="border-soft-champagne/30 text-soft-champagne hover:bg-soft-champagne/10 rounded-full w-full"
+                className="bg-transparent border-soft-champagne/30 text-soft-champagne hover:bg-soft-champagne/10 hover:text-soft-champagne rounded-full w-full"
                 asChild
               >
                 <Link href="/contacto" onClick={() => setIsOpen(false)}>

@@ -117,7 +117,7 @@ export default function BlogPage() {
             </p>
             <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl text-soft-champagne leading-tight mb-6">
               <span className="text-balance">Recursos para tu</span>
-              <span className="block mt-2 text-gradient">transformación profesional</span>
+              <span className="block mt-2 text-gradient-gold">transformación profesional</span>
             </h1>
             <p className="text-soft-champagne/70 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">
               Artículos, guías y reflexiones para mujeres que buscan reinventarse 
@@ -128,7 +128,7 @@ export default function BlogPage() {
       </section>
 
       {/* Categories */}
-      <section className="py-8 bg-soft-champagne border-b border-deep-navy/10 sticky top-16 z-40">
+      <section className="py-8 bg-white border-b border-deep-navy/10 sticky top-16 z-40">
         <div className="container mx-auto px-6">
           <div className="flex gap-3 overflow-x-auto pb-2 scrollbar-hide">
             {categories.map((category, index) => (
@@ -148,7 +148,7 @@ export default function BlogPage() {
       </section>
 
       {/* Featured Post */}
-      <section className="py-16 bg-soft-champagne">
+      <section className="py-16 bg-white">
         <div className="container mx-auto px-6">
           <div className="max-w-6xl mx-auto">
             <Link 
@@ -200,7 +200,7 @@ export default function BlogPage() {
       </section>
 
       {/* Blog Grid */}
-      <section className="py-16 bg-soft-champagne">
+      <section className="py-16 bg-white">
         <div className="container mx-auto px-6">
           <div className="max-w-6xl mx-auto">
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
