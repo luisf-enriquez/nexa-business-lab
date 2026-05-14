@@ -44,7 +44,7 @@ export function HeroSection() {
             size="lg"
             className="bg-gradient-to-r from-royal-purple to-magenta-glow hover:opacity-90 text-white font-medium text-lg px-8 py-6 btn-premium pulse-glow"
           >
-            <Link href="/aplicar">
+            <Link href="/contacto">
               Aplicar a NEXA
               <ArrowRight className="ml-2 w-5 h-5" />
             </Link>
@@ -55,9 +55,9 @@ export function HeroSection() {
             variant="outline"
             className="bg-transparent border-sunset-gold text-sunset-gold hover:bg-sunset-gold hover:text-deep-navy font-medium text-lg px-8 py-6"
           >
-            <Link href="/agenda">
+            <a href="https://calendly.com/nexabussinesslab/30min" target="_blank" rel="noopener noreferrer">
               Agenda tu Cita Estratégica
-            </Link>
+            </a>
           </Button>
         </div>
 

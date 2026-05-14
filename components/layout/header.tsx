@@ -76,13 +76,13 @@ export function Header() {
               variant="outline"
               className="border-sunset-gold text-sunset-gold hover:bg-sunset-gold hover:text-deep-navy font-medium"
             >
-              <Link href="/agenda">Agenda tu Cita</Link>
+              <a href="https://calendly.com/nexabussinesslab/30min" target="_blank" rel="noopener noreferrer">Agenda tu Cita</a>
             </Button>
             <Button
               asChild
               className="bg-gradient-to-r from-royal-purple to-magenta-glow hover:opacity-90 text-white font-medium btn-premium"
             >
-              <Link href="/aplicar">Aplicar a NEXA</Link>
+              <Link href="/contacto">Aplicar a NEXA</Link>
             </Button>
           </div>
 
@@ -122,13 +122,13 @@ export function Header() {
                 variant="outline"
                 className="border-sunset-gold text-sunset-gold hover:bg-sunset-gold hover:text-deep-navy"
               >
-                <Link href="/agenda">Agenda tu Cita Estratégica</Link>
+                <a href="https://calendly.com/nexabussinesslab/30min" target="_blank" rel="noopener noreferrer">Agenda tu Cita Estratégica</a>
               </Button>
               <Button
                 asChild
                 className="bg-gradient-to-r from-royal-purple to-magenta-glow text-white"
               >
-                <Link href="/aplicar">Aplicar a NEXA</Link>
+                <Link href="/contacto">Aplicar a NEXA</Link>
               </Button>
             </div>
           </div>

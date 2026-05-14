@@ -199,7 +199,7 @@ export default function ServiciosPage() {
                 className="bg-transparent border-soft-champagne/30 text-soft-champagne hover:bg-soft-champagne/10 hover:text-soft-champagne rounded-full px-8"
                 asChild
               >
-                <Link href="/aplicar">
+                <Link href="/contacto">
                   Aplicar a NEXA
                 </Link>
               </Button>
@@ -271,10 +271,10 @@ export default function ServiciosPage() {
               className="bg-sunset-gold hover:bg-sunset-gold/90 text-deep-navy rounded-full px-8"
               asChild
             >
-              <Link href="/contacto" className="flex items-center gap-2">
+              <a href="https://calendly.com/nexabussinesslab/30min" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2">
                 Agendar Llamada Gratuita
                 <ArrowRight size={18} />
-              </Link>
+              </a>
             </Button>
           </div>
         </div>

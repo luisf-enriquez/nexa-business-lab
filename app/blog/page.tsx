@@ -3,89 +3,13 @@ import { Navigation } from "@/components/navigation"
 import { Footer } from "@/components/footer"
 import Link from "next/link"
 import { ArrowRight, Clock, Tag } from "lucide-react"
+import { featuredPost, blogPosts } from "@/lib/blog-data"
 
 export const metadata: Metadata = {
   title: "Blog | NEXA Business Lab - Recursos para Mujeres Profesionales",
   description: "Artículos sobre reinvención profesional femenina, marca personal, negocios con propósito e independencia financiera para mujeres.",
   keywords: "blog reinvención profesional, marca personal femenina, negocios con propósito, independencia financiera femenina, emprendimiento mujeres",
 }
-
-const featuredPost = {
-  slug: "como-reinventarte-profesionalmente-despues-40",
-  title: "Cómo reinventarte profesionalmente después de los 40: Guía completa",
-  excerpt: "Descubre el proceso paso a paso para transformar tu carrera a cualquier edad. Tu experiencia es tu mayor activo.",
-  category: "Reinvención Profesional",
-  readTime: "12 min",
-  date: "15 Mar 2025",
-  image: "/blog/reinvencion-40.jpg"
-}
-
-const blogPosts = [
-  {
-    slug: "crear-oferta-high-ticket",
-    title: "Cómo crear una oferta high ticket que tus clientes quieran comprar",
-    excerpt: "Aprende a estructurar ofertas premium que comuniquen valor y justifiquen inversiones significativas.",
-    category: "Estrategia de Negocio",
-    readTime: "8 min",
-    date: "10 Mar 2025"
-  },
-  {
-    slug: "marca-personal-femenina-autentica",
-    title: "Marca personal femenina: Cómo construirla desde tu autenticidad",
-    excerpt: "Tu marca personal debe ser un reflejo de quien eres, no una máscara. Aprende a construirla con integridad.",
-    category: "Marca Personal",
-    readTime: "10 min",
-    date: "5 Mar 2025"
-  },
-  {
-    slug: "superar-sindrome-impostora",
-    title: "Síndrome de la impostora: Por qué lo sientes y cómo superarlo",
-    excerpt: "El síndrome de la impostora afecta al 70% de las mujeres profesionales. Descubre estrategias para vencerlo.",
-    category: "Mindset",
-    readTime: "9 min",
-    date: "28 Feb 2025"
-  },
-  {
-    slug: "independencia-financiera-mujeres",
-    title: "Independencia financiera para mujeres: Más allá del salario",
-    excerpt: "Crear múltiples fuentes de ingreso es clave para la verdadera libertad financiera. Te enseñamos cómo.",
-    category: "Finanzas",
-    readTime: "11 min",
-    date: "20 Feb 2025"
-  },
-  {
-    slug: "vender-sin-ser-agresiva",
-    title: "Cómo vender sin sentirte agresiva o desesperada",
-    excerpt: "Las ventas consultivas te permiten ayudar a tus clientes mientras generas ingresos. Aprende este enfoque.",
-    category: "Ventas",
-    readTime: "7 min",
-    date: "15 Feb 2025"
-  },
-  {
-    slug: "encontrar-proposito-profesional",
-    title: "Cómo encontrar tu propósito profesional en 5 pasos",
-    excerpt: "Tu propósito no se encuentra, se construye. Un proceso práctico para descubrir tu misión.",
-    category: "Propósito",
-    readTime: "8 min",
-    date: "10 Feb 2025"
-  },
-  {
-    slug: "liderazgo-femenino-empresa",
-    title: "Liderazgo femenino: Lidera desde tu esencia, no desde la imitación",
-    excerpt: "El liderazgo femenino tiene características únicas. Aprende a potenciar las tuyas.",
-    category: "Liderazgo",
-    readTime: "9 min",
-    date: "5 Feb 2025"
-  },
-  {
-    slug: "transicion-empleada-empresaria",
-    title: "De empleada a empresaria: Lo que nadie te cuenta",
-    excerpt: "La transición tiene desafíos que pocos mencionan. Prepárate con estos consejos.",
-    category: "Emprendimiento",
-    readTime: "10 min",
-    date: "1 Feb 2025"
-  }
-]
 
 const categories = [
   "Todos",

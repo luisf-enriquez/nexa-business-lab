@@ -278,7 +278,7 @@ export default function TestDiagnosticoPage() {
                       className="flex-1 bg-gradient-to-r from-royal-purple to-magenta-glow hover:opacity-90 text-white rounded-full btn-premium"
                       asChild
                     >
-                      <Link href="/aplicar">
+                      <Link href="/contacto">
                         Aplicar a NEXA
                         <ArrowRight className="ml-2 w-5 h-5" />
                       </Link>
@@ -289,9 +289,9 @@ export default function TestDiagnosticoPage() {
                       className="flex-1 bg-transparent border-soft-champagne/30 text-soft-champagne hover:bg-soft-champagne/10 hover:text-soft-champagne rounded-full"
                       asChild
                     >
-                      <Link href="/contacto">
+                      <a href="https://calendly.com/nexabussinesslab/30min" target="_blank" rel="noopener noreferrer">
                         Agendar Cita Estratégica
-                      </Link>
+                      </a>
                     </Button>
                   </div>
                 </div>

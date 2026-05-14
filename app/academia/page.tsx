@@ -232,7 +232,7 @@ transformación
                     }`}
                     asChild
                   >
-                    <Link href="/aplicar">
+                    <Link href="/contacto">
                       Aplicar Ahora
                       <ArrowRight className="ml-2 w-4 h-4" />
                     </Link>
@@ -379,7 +379,7 @@ ideal para ti?
                 className="bg-gradient-to-r from-royal-purple to-magenta-glow hover:opacity-90 text-white rounded-full px-8 py-6 btn-premium"
                 asChild
               >
-                <Link href="/test">
+                <Link href="/diagnostico">
                   Realizar Test Diagnóstico
                   <ArrowRight className="ml-2 w-5 h-5" />
                 </Link>
@@ -390,9 +390,19 @@ ideal para ti?
                 className="border-deep-navy text-deep-navy hover:bg-deep-navy hover:text-soft-champagne rounded-full px-8 py-6"
                 asChild
               >
-                <Link href="/contacto">
+                <a href="https://calendly.com/nexabussinesslab/30min" target="_blank" rel="noopener noreferrer">
                   Agenda tu Cita Estratégica
-                </Link>
+                </a>
+              </Button>
+              <Button
+                size="lg"
+                variant="outline"
+                className="border-deep-navy text-deep-navy hover:bg-deep-navy hover:text-soft-champagne rounded-full px-8 py-6"
+                asChild
+              >
+                <a href="https://wa.me/573234996659" target="_blank" rel="noopener noreferrer">
+                  Escríbenos por WhatsApp
+                </a>
               </Button>
             </div>
           </div>

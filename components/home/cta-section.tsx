@@ -47,7 +47,7 @@ export function CTASection() {
               className="bg-royal-purple hover:bg-royal-purple/90 text-white rounded-full px-8 py-6 text-base btn-premium pulse-glow"
               asChild
             >
-              <Link href="/aplicar" className="flex items-center gap-2">
+              <Link href="/contacto" className="flex items-center gap-2">
                 Aplicar a NEXA
                 <ArrowRight size={18} />
               </Link>
@@ -58,10 +58,10 @@ export function CTASection() {
               className="bg-transparent border-soft-champagne/30 text-soft-champagne hover:bg-soft-champagne/10 hover:text-soft-champagne hover:border-soft-champagne/50 rounded-full px-8 py-6 text-base"
               asChild
             >
-              <Link href="/contacto" className="flex items-center gap-2">
+              <a href="https://calendly.com/nexabussinesslab/30min" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2">
                 <Calendar size={18} />
                 Agenda tu Cita Estratégica
-              </Link>
+              </a>
             </Button>
           </div>
 

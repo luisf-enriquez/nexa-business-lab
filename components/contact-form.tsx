@@ -40,6 +40,8 @@ export function ContactForm() {
     // Simulate form submission
     await new Promise(resolve => setTimeout(resolve, 1500))
     
+    window.open("https://calendly.com/nexabussinesslab/30min", "_blank", "noopener,noreferrer")
+    
     setIsSubmitting(false)
     setIsSubmitted(true)
   }

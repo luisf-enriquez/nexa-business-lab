@@ -238,7 +238,7 @@ experiencia
                 className="bg-gradient-to-r from-royal-purple to-magenta-glow hover:opacity-90 text-white rounded-full px-8 py-6 btn-premium"
                 asChild
               >
-                <Link href="/aplicar">
+                <Link href="/contacto">
                   Aplicar a NEXA
                   <ArrowRight className="ml-2 w-5 h-5" />
                 </Link>
@@ -249,9 +249,9 @@ experiencia
                 className="border-sunset-gold text-sunset-gold hover:bg-sunset-gold hover:text-deep-navy rounded-full px-8 py-6"
                 asChild
               >
-                <Link href="/contacto">
+                <a href="https://calendly.com/nexabussinesslab/30min" target="_blank" rel="noopener noreferrer">
                   Agenda tu Cita Estratégica
-                </Link>
+                </a>
               </Button>
             </div>
           </div>

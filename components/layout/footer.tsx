@@ -116,7 +116,7 @@ export function Footer() {
             </ul>
             <div className="mt-6">
               <Link
-                href="/aplicar"
+                href="/contacto"
                 className="inline-block bg-gradient-to-r from-royal-purple to-magenta-glow text-white text-sm font-medium px-6 py-3 rounded-md hover:opacity-90 transition-opacity"
               >
                 Aplicar a NEXA

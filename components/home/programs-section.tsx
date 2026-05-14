@@ -157,7 +157,7 @@ export function ProgramsSection() {
                   }`}
                   asChild
                 >
-                  <Link href="/aplicar" className="flex items-center justify-center gap-2">
+                  <Link href="/contacto" className="flex items-center justify-center gap-2">
                     {program.cta}
                     <ArrowRight size={16} />
                   </Link>

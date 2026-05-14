@@ -74,13 +74,13 @@ export function Navigation() {
               className="bg-transparent border-soft-champagne/30 text-soft-champagne hover:bg-soft-champagne/10 hover:text-soft-champagne hover:border-soft-champagne/50 rounded-full px-6"
               asChild
             >
-              <Link href="/contacto">Agenda tu Cita</Link>
+              <a href="https://calendly.com/nexabussinesslab/30min" target="_blank" rel="noopener noreferrer">Agenda tu Cita</a>
             </Button>
             <Button
               className="bg-royal-purple hover:bg-royal-purple/90 text-white rounded-full px-6 btn-premium"
               asChild
             >
-              <Link href="/aplicar">Aplicar a NEXA</Link>
+              <Link href="/contacto">Aplicar a NEXA</Link>
             </Button>
           </div>
 
@@ -118,15 +118,15 @@ export function Navigation() {
                 className="bg-transparent border-soft-champagne/30 text-soft-champagne hover:bg-soft-champagne/10 hover:text-soft-champagne rounded-full w-full"
                 asChild
               >
-                <Link href="/contacto" onClick={() => setIsOpen(false)}>
+                <a href="https://calendly.com/nexabussinesslab/30min" target="_blank" rel="noopener noreferrer" onClick={() => setIsOpen(false)}>
                   Agenda tu Cita Estratégica
-                </Link>
+                </a>
               </Button>
               <Button
                 className="bg-royal-purple hover:bg-royal-purple/90 text-white rounded-full w-full"
                 asChild
               >
-                <Link href="/aplicar" onClick={() => setIsOpen(false)}>
+                <Link href="/contacto" onClick={() => setIsOpen(false)}>
                   Aplicar a NEXA
                 </Link>
               </Button>
