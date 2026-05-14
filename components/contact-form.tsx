@@ -36,12 +36,18 @@ export function ContactForm() {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
     setIsSubmitting(true)
-    
-    // Simulate form submission
-    await new Promise(resolve => setTimeout(resolve, 1500))
-    
+
+    try {
+      await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(formData),
+      })
+    } catch (err) {
+      console.error("Contact form submission error:", err)
+    }
+
     window.open("https://calendly.com/nexabussinesslab/30min", "_blank", "noopener,noreferrer")
-    
     setIsSubmitting(false)
     setIsSubmitted(true)
   }
